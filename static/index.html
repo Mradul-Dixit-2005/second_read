@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SecondRead</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/static/styles.css?v=2">
+<!-- Bundled copies of Tailwind, Chart.js and Lucide: demo works without venue Wi-Fi -->
+<script src="/static/vendor/tailwind.js"></script>
+<script src="/static/vendor/chart.js"></script>
+<script src="/static/vendor/lucide.js"></script>
+</head>
+<body>
+<header id="top">
+  <div class="brand"><div class="logo" aria-hidden="true"><i></i><i></i></div><div><h1>SecondRead</h1><p>Other agents remember what you decided. SecondRead remembers whether you were right.</p></div></div>
+  <div id="pill"></div>
+  <div id="kpis"></div>
+</header>
+<div id="bar">
+  <nav aria-label="Views">
+    <button data-view="triage"><i data-lucide="inbox"></i>Triage</button>
+    <button data-view="beliefs"><i data-lucide="git-branch"></i>Beliefs and drift</button>
+    <button data-view="proof"><i data-lucide="bar-chart-3"></i>Benchmark</button>
+    <button data-view="sandbox"><i data-lucide="flask-conical"></i>Break my agent</button>
+  </nav>
+  <div class="flex items-center gap-3 depth"><span>Memory</span><div class="seg" id="stages"></div><button id="reset" class="ghost"><i data-lucide="rotate-ccw"></i>Reset session</button></div>
+</div>
+<main id="view"></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="dialog"></dialog>
+<script src="/static/app.js?v=2"></script>
+</body>
+</html>

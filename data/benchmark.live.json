@@ -1,0 +1,251 @@
+{
+ "mode": "live",
+ "backend": "hindsight+openai/gpt-oss-20b",
+ "test_cases": 20,
+ "arms": {
+  "stateless": {
+   "label": "Stateless LLM",
+   "points": [
+    {
+     "stage": 5,
+     "cases": 20,
+     "correct": 12,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 34400,
+     "capital_stuck_inr": 261280,
+     "needless_visits": 2,
+     "loss_inr": 2400,
+     "accuracy": 60,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 12
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 0
+      }
+     }
+    },
+    {
+     "stage": 20,
+     "cases": 20,
+     "correct": 12,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 34400,
+     "capital_stuck_inr": 261280,
+     "needless_visits": 2,
+     "loss_inr": 2400,
+     "accuracy": 60,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 12
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 0
+      }
+     }
+    },
+    {
+     "stage": 40,
+     "cases": 20,
+     "correct": 12,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 34400,
+     "capital_stuck_inr": 261280,
+     "needless_visits": 2,
+     "loss_inr": 2400,
+     "accuracy": 60,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 12
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 0
+      }
+     }
+    }
+   ]
+  },
+  "keyword": {
+   "label": "Keyword RAG (BM25)",
+   "points": [
+    {
+     "stage": 5,
+     "cases": 20,
+     "correct": 15,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 213456,
+     "capital_stuck_inr": 82224,
+     "needless_visits": 3,
+     "loss_inr": 3600,
+     "accuracy": 75,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 11
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 4
+      }
+     }
+    },
+    {
+     "stage": 20,
+     "cases": 20,
+     "correct": 13,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 34400,
+     "capital_stuck_inr": 261280,
+     "needless_visits": 0,
+     "loss_inr": 0,
+     "accuracy": 65,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 13
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 0
+      }
+     }
+    },
+    {
+     "stage": 40,
+     "cases": 20,
+     "correct": 16,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 213456,
+     "capital_stuck_inr": 82224,
+     "needless_visits": 1,
+     "loss_inr": 1200,
+     "accuracy": 80,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 12
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 4
+      }
+     }
+    }
+   ]
+  },
+  "secondread": {
+   "label": "SecondRead",
+   "points": [
+    {
+     "stage": 5,
+     "cases": 20,
+     "correct": 14,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 257280,
+     "capital_stuck_inr": 38400,
+     "needless_visits": 6,
+     "loss_inr": 7200,
+     "accuracy": 70,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 8
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 6
+      }
+     }
+    },
+    {
+     "stage": 20,
+     "cases": 20,
+     "correct": 11,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 22752,
+     "capital_stuck_inr": 272928,
+     "needless_visits": 0,
+     "loss_inr": 0,
+     "accuracy": 55,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 11
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 0
+      }
+     }
+    },
+    {
+     "stage": 40,
+     "cases": 20,
+     "correct": 17,
+     "blocked_inr": 409952,
+     "blocked": 11,
+     "wrong_release_inr": 0,
+     "wrong_release": 0,
+     "capital_released_inr": 213456,
+     "capital_stuck_inr": 82224,
+     "needless_visits": 0,
+     "loss_inr": 0,
+     "accuracy": 85,
+     "failed": 0,
+     "groups": {
+      "wording": {
+       "cases": 13,
+       "correct": 13
+      },
+      "drift": {
+       "cases": 7,
+       "correct": 4
+      }
+     }
+    }
+   ]
+  }
+ },
+ "assumptions": {
+  "complaint_cost_inr": 2500,
+  "visit_cost_inr": 1200
+ }
+}
