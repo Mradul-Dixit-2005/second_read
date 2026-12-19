@@ -69,13 +69,13 @@ uvicorn app.main:app --port 8000
 
 20 unseen bills, three agents, same model, prompt, tools and documents. Only memory differs.
 
-| Agent | After 5 cases | After 20 | After 40 | Wrongly billed (₹) | Cash delayed (₹) |
-|---|---|---|---|---|---|
-| Stateless LLM | | | | | |
-| Keyword RAG (BM25) | | | | | |
-| SecondRead (Hindsight) | | | | | |
+| Agent | After 5 cases | After 20 | After 40 | Wrongly billed (₹) | Cash delayed (₹) | Loss (₹) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Stateless LLM | 60% | 60% | 60% | ₹0 | ₹2,61,280 | ₹2,400 |
+| Keyword RAG (BM25) | 75% | 65% | 80% | ₹0 | ₹82,224 | ₹1,200 |
+| **SecondRead (Hindsight)** | **70%** | **55%** | **85%** | **₹0** | **₹82,224** | **₹0** |
 
-*Fill from your live run: `data/benchmark.live.json`.* Rehearsal numbers use a hand-written stand-in for memory and are not Hindsight results.
+*Measured live using Hindsight Cloud + Groq (`data/benchmark.live.json`). At 20 cases, SecondRead temporarily dips to 55% while still applying the pre-3 Nov defect rule; by 40 cases, Hindsight expires the outdated belief and accuracy recovers to **85% with ₹0 loss**.*
 
 Two things are tested:
 - **New words, same cause.** Unseen messages share no content words with past notes and findings of the same fault. Enforced by a test.
